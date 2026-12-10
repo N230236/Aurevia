@@ -1,45 +1,164 @@
+body{
+    margin:0;
+    padding-top:60px;
+}
 nav{
     display:flex;
+    justify-content:space-evenly;
+    position:fixed;
 }
 nav.navbar{
     display:flex;
     width:100%;
-    height:80px;
+    height:60px;
     background-color: #f5ebdd;
     border-radius:5px;
-    font-size: 35px;
-    font-family:'Courier New', Courier, monospace;
     margin-left:0;
-    justify-content: space-evenly;
+    justify-content: space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
 }
-.icons{
+.brand{
     display:flex;
-    gap:25px;
+    justify-content:center;
+    align-items:center;
+    font-size: 35px;
+    font-family: "Smokum", serif;
+    font-weight: 400;
+  font-style: normal;
+
+}
+.left{
+    display:flex;
+    justify-content:space-between;
+
+}
+.matter{
+    margin-bottom:0;
+    font-family: "Zeyada", cursive;
+    font-style: normal;
     font-size:20px;
-    cursor: pointer;
+    margin-left:10px;
+}
+.search input{
+    width: 350px;
+    box-shadow:inset 0 0 5px rgba(0,0,0,0.3);
+    border-top:none;
+    border-left:none;
+    height:35px;
+}
+.search input:hover{
+    border:1px solid black;
+}
+.right{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+i{
+    font-size: 20px;
+    margin-left: 10px;
+    background-color: black;
 }
 .hero{
+    display:flex;
     width:100%;
     height:300px;
     background-color:#e9ded0;
+    flex-direction:column;
+}
+.moving-text{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align:center;
+    font-size:22px;
+    height:20px;
+    white-space:nowrap;
+    align-content:top;
+}
+.hero-items{
+    display:flex;
+    flex-direction:column;
+    height:180px;
+    width:400px;
+    margin-top:20px;
+}
+.hero-bottom{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+}
+.hero-name{
+    width:140px;
+    height:23px;
+    font-family:'Courier New', Courier, monospace;
+    font-size:22px;
+    background-color:#ceb197;
+    border-radius:10px;
+    align-content:center;
+}
+.hero-bottom p{
+    text-align:center;
+}
+.bottom{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+    margin-top:20px;
+}
+div.hero-items{
+    display:flex;
+    flex-direction:column;
+    height:180px;
+    width:400px;
+    margin-top:20px;
+}
+.hero-items img{
+    height:100%;
+    width:100%;
+    object-fit: cover;
+}
+.hero-items img:hover{
+    border:3px solid#76552f;
+    cursor:pointer;
 }
 .collections{
     width:100%;
     height:550px;
     background-color:#ffffff;
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows:repeat(2,1fr);
+    gap:6px;
+    padding:10px;
 }
-.products{
+.collection-items{
+    display:block;
+    justify-content: center;
+}
+.collection-items img{
+    height:180px;;
     width:100%;
-    height:300;
-    background-color:#f8f3ec;
+    object-fit: cover;
+}
+.collection-items p{
+    text-align:center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:#76552f;
+    font-size:18px;
+    width:80px;
+    white-space:nowrap;
+    align-content:bottom;
 }
 .about{
     width:100%;
-    height:100px;
-    background-color:#e9ded0;
+    height:350px;
+    background-color:#ece6dd;
 }
 .footer{
     width:100%;
-    height:70px;
+    height:120px;
     background-color:#33291f;
 }
