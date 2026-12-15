@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>gold jewellery</title>
+</head>
+<style>
+    body{
+        background-color: rgb(241, 231, 218);
+    }
+    .gold{
+        display:grid;
+        grid-template-columns: repeat(3,1fr);
+        grid-template-rows: repeat(3,1fr);
+        
+    }
+    .gold-items{
+        height:280px;
+        width:430px;
+        border:1px solid rgb(36, 32, 32);
+        margin-bottom:7px;
+        display:flex;
+        flex-direction:column;
+        justify-content: flex-start;
+        border-radius:10px;
+    }
+    .gold-items img{
+        height:80%;
+        width:100%;
+        object-fit: cover;
+        border-top-left-radius:10px;
+        border-top-right-radius: 10px;
+    }
+    .items-bottom{
+        display:flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    button{
+        height:30px;
+        width:70px;
+        padding:7px;
+        background-color: rgb(231, 101, 26);
+        color:white;
+        border:none;
+        border-radius: 5px;
+        white-space: nowrap;
+    }
+    p{
+        font-size:20px;
+    }
+    .cart{
+        display:flex;
+        flex-direction:row;
+        justify-content: space-evenly;
+        align-items:center;
+        background-color:rgb(231, 101, 26) ;
+        border-radius: 5px;
+    }
+</style>
+<body>
+    <script>
+        let cart=[];
+        function addToCart(image,price){
+            let product={
+                image:image,
+                price:price
+            };
+            cart.push(product);
+            document.getElementById("cart-count").innerText=cart.length;
+            alert("item added to cart");
+        }
+    </script>
+    <div class="gold">
+        <div class="gold-items">
+        <img src="C:\Users\SNEHA\Documents\aurevia jewelleres\collections\assets\gold1.webp">
+        <div class="items-bottom">
+            <div><p> $5000</p></div>
+            <div class="cart">
+                <div><button>-</button></div>
+                <button>Add to Cart</button>
+                <div><button onclick="addToCart('assets/gold1.webp',5000)">+</button></div>
+            </div>
+        </div>
+        </div>
+        <div class="gold-items">
+        <img src="C:\Users\SNEHA\Documents\aurevia jewelleres\collections\assets\gold2.jpg">
+        <div class="items-bottom">
+            <div><p> $7000</p></div>
+            <div class="cart">
+                <div><button>-</button></div>
+                <button>Add to Cart</button>
+                <div><button onclick="addToCart('assets/gold2.webp',7000)">+</button></div>
+            </div>
+        </div>
+        </div>
+        <div class="gold-items">
+        <img src="C:\Users\SNEHA\Documents\aurevia jewelleres\collections\assets\gold6.jpg">
+        <div class="items-bottom">
+            <div><p> $10000</p></div>
+            <div class="cart">
+                <div><button>-</button></div>
+                <button>Add to Cart</button>
+                <div><button>+</button></div>
+            </div>
+        </div>
+        </div>
+        <div class="gold-items">
+        <img src="C:\Users\SNEHA\Documents\aurevia jewelleres\collections\assets\gold9.jpg">
+        <div class="items-bottom">
+            <div><p> $2200</p></div>
+            <div class="cart">
+                <div><button>-</button></div>
+                <button>Add to Cart</button>
+                <div><button>+</button></div>
+            </div>
+        </div>
+        </div >
+        <div class="gold-items">
+        <img src="C:\Users\SNEHA\Documents\aurevia jewelleres\collections\assets\hold4.jpg">
+        <div class="items-bottom">
+            <div><p> $1500</p></div>
+            <div class="cart">
+                <div><button>-</button></div>
+                <button>Add to Cart</button>
+                <div><button>+</button></div>
+            </div>
+        </div>
+        </div>
+        <div class="gold-items">
+        <img src="C:\Users\SNEHA\Documents\aurevia jewelleres\collections\assets\gold7.jpg">
+        <div class="items-bottom">
+            <div><p> $1700</p></div>
+            <div class="cart">
+                <div><button>-</button></div>
+                <button>Add to Cart</button>
+                <div><button>+</button></div>
+            </div>
+        </div>
+        </div>
+        <div class="gold-items">
+        <img src="C:\Users\SNEHA\Documents\aurevia jewelleres\collections\assets\gold8.webp">
+        <div class="items-bottom">
+            <div><p> $1800</p></div>
+            <div class="cart">
+                <div><button>-</button></div>
+                <button>Add to Cart</button>
+                <div><button>+</button></div>
+            </div>
+        </div>
+        </div>
+        <div class="gold-items">
+        <img src="C:\Users\SNEHA\Documents\aurevia jewelleres\collections\assets\golg5.webp">
+        <div class="items-bottom">
+            <div><p> $2800</p></div>
+            <div class="cart">
+                <div><button>-</button></div>
+                <button>Add to Cart</button>
+                <div><button>+</button></div>
+            </div>
+        </div>
+        </div>
+        <div class="gold-items">
+        <img src="C:\Users\SNEHA\Documents\aurevia jewelleres\collections\assets\gold3.jpg">
+        <div class="items-bottom">
+            <div><p> $2000</p></div>
+            <div class="cart">
+                <div><button>-</button></div>
+                <button>Add to Cart</button>
+                <div><button>+</button></div>
+            </div>
+        </div>
+        </div>
+    </div>
+</body>
+</html>
