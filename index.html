@@ -12,7 +12,18 @@
     </head>
     <body>
         <script src="https://kit.fontawesome.com/YOUR_KIT_CODE.js"></script>
-        <script src="brand.js"></script>
+
+    <div id="intro">
+            <video id="introvideo" autoplay muted playsinline preload="auto">
+                <source src="images/20261215_154626645.mp4" type="video/mp4">
+            </video>
+            <audio id="bgmusic" preload="auto">
+                <source src="assests\Padi Padi Leche Manasu Bgm Ringtone Download - MobCup.Com.Co.mp3.mpeg" type="audio/mpeg">
+            </audio>
+            <button type="button" id="soundbtn">Enable Sound</button>
+            <button type="botton" id="skipbtn"> Skip Intro</button>
+    </div>
+    <div id="maincontent">
     <nav class="navbar">
         <div class="left">
             <div class="brand"> Aurevia </div>
@@ -26,8 +37,11 @@
             <a href="#" onclick=showCart()"><div class="cart"><i class="fa-solid fa-cart-shopping"></i></div></a>
             <div class="account"><i class="fa-solid fa-user"></i></div>
         </div>
-</div>
+    </div>
     </nav>
+    <section id="video-section">
+        <img src="images/8e721df55983856_file_00000000377082088dd93cf9ab1cec8f_speed_1.25.gif">
+    </section>
     <section id="home">
     <div class="hero">
         <div class="moving-text"><p> Welcome to AUREVIA JEWELLERS Discover Timeless Elegance|Exclusive Jewellery Collection
@@ -39,10 +53,14 @@
                 </a>
             </div>
             <div class="hero-items">
+                <a href="silver.html" target="_blank">
                 <img src="images/silver-chain1.jpg">
+                </a>
             </div>
             <div class="hero-items">
+                <a href="diamond.html">
                 <img src="images/diamond-all1.jpg">
+                </a>
             </div>
         </div>
         <div class="hero-bottom">
@@ -112,6 +130,19 @@
         </div>
     </div>
     </section>
+    <section class="aurevia-video">
+        <h2> Discover the Elegance of AUREVIA</h2>
+        <p> Experience the beauty of timeless jewellery</p>
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/yGMVKa8oryE" 
+            title="Aurevia Jewellery Collection"
+            width="560"
+            height="315"
+            referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
     <div class="footer">
         <div class="footer-top">
             <div class="footer-left">
@@ -141,6 +172,9 @@
             <p> 2026 Aurevia.All rights reserved</p>
         </div>
     </div>
+    </div>
+            <script src="brand.js">
 
+            </script>
     </body>
 </html>
