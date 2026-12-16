@@ -14,7 +14,7 @@
         
     }
     .gold-items{
-        height:280px;
+        height:400px;
         width:430px;
         border:1px solid rgb(36, 32, 32);
         margin-bottom:7px;
@@ -24,7 +24,7 @@
         border-radius:10px;
     }
     .gold-items img{
-        height:80%;
+        height:70%;
         width:100%;
         object-fit: cover;
         border-top-left-radius:10px;
@@ -57,30 +57,31 @@
         background-color:rgb(231, 101, 26) ;
         border-radius: 5px;
     }
+    .cart-style button:hover{
+        background-color:rgb(241, 116, 43) ;
+        cursor:pointer;
+
+    }
+    .div-bottom p{
+        font-size:10px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
 </style>
 <body>
-    <script>
-        let cart=[];
-        function addToCart(image,price){
-            let product={
-                image:image,
-                price:price
-            };
-            cart.push(product);
-            document.getElementById("cart-count").innerText=cart.length;
-            alert("item added to cart");
-        }
-    </script>
     <div class="gold">
         <div class="gold-items">
         <img src="images/gold1.webp">
         <div class="items-bottom">
             <div><p> $5000</p></div>
             <div class="cart">
-                <div><button>-</button></div>
+                <div class="cart-style"><button>-</button></div>
                 <button>Add to Cart</button>
-                <div><button onclick="addToCart('images/gold1.webp',5000)">+</button></div>
+                <div class="cart-style"><button onclick="addToCart('images/gold1.webp',5000)">+</button></div>
             </div>
+        </div>
+        <div div-bottom>
+            <h3> Golden Grace Bangles</h3>
+            <p> Elegant gold bangles that add charm to every occation</p>
         </div>
         </div>
         <div class="gold-items">
@@ -88,9 +89,9 @@
         <div class="items-bottom">
             <div><p> $7000</p></div>
             <div class="cart">
-                <div><button>-</button></div>
+                <div class="cart-style"><button>-</button></div>
                 <button>Add to Cart</button>
-                <div><button onclick="addToCart('images/gold2.webp',7000)">+</button></div>
+                <div class="cart-style"><button onclick="addToCart('images/gold2.webp',7000)">+</button></div>
             </div>
         </div>
         </div>
@@ -99,9 +100,9 @@
         <div class="items-bottom">
             <div><p> $10000</p></div>
             <div class="cart">
-                <div><button>-</button></div>
+                <div class="cart-style"><button>-</button></div>
                 <button>Add to Cart</button>
-                <div><button>+</button></div>
+                <div class="cart-style"><button>+</button></div>
             </div>
         </div>
         </div>
@@ -110,9 +111,9 @@
         <div class="items-bottom">
             <div><p> $2200</p></div>
             <div class="cart">
-                <div><button>-</button></div>
+                <div class="cart-style"><button>-</button></div>
                 <button>Add to Cart</button>
-                <div><button>+</button></div>
+                <div class="cart-style"><button>+</button></div>
             </div>
         </div>
         </div >
@@ -121,9 +122,9 @@
         <div class="items-bottom">
             <div><p> $1500</p></div>
             <div class="cart">
-                <div><button>-</button></div>
+                <div class="cart-style"><button>-</button></div>
                 <button>Add to Cart</button>
-                <div><button>+</button></div>
+                <div class="cart-style"><button>+</button></div>
             </div>
         </div>
         </div>
@@ -132,9 +133,9 @@
         <div class="items-bottom">
             <div><p> $1700</p></div>
             <div class="cart">
-                <div><button>-</button></div>
+                <div class="cart-style"><button>-</button></div>
                 <button>Add to Cart</button>
-                <div><button>+</button></div>
+                <div class="cart-style"><button>+</button></div>
             </div>
         </div>
         </div>
@@ -143,9 +144,9 @@
         <div class="items-bottom">
             <div><p> $1800</p></div>
             <div class="cart">
-                <div><button>-</button></div>
+                <div class="cart-style"><button>-</button></div>
                 <button>Add to Cart</button>
-                <div><button>+</button></div>
+                <div class="cart-style"><button>+</button></div>
             </div>
         </div>
         </div>
@@ -154,9 +155,9 @@
         <div class="items-bottom">
             <div><p> $2800</p></div>
             <div class="cart">
-                <div><button>-</button></div>
+                <div class="cart-style"><button>-</button></div>
                 <button>Add to Cart</button>
-                <div><button>+</button></div>
+                <div class="cart-style"><button>+</button></div>
             </div>
         </div>
         </div>
@@ -165,12 +166,18 @@
         <div class="items-bottom">
             <div><p> $2000</p></div>
             <div class="cart">
-                <div><button>-</button></div>
+                <div class="cart-style"><button>-</button></div>
                 <button>Add to Cart</button>
-                <div><button>+</button></div>
+                <div class="cart-style"><button>+</button></div>
             </div>
         </div>
         </div>
     </div>
+        <script>
+        let cart=[];
+        function addToCart(image,price){
+            
+        }
+    </script>
 </body>
 </html>
